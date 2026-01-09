@@ -1,0 +1,104 @@
+/* =======================================
+   GENERAL STYLING
+======================================= */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0f172a; /* dark background */
+  color: #fff;
+  text-align: center;
+}
+
+/* =======================================
+   HEADER
+======================================= */
+header {
+  background: #020617;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 5px 0 0 0;
+  font-size: 1rem;
+}
+
+/* =======================================
+   MAIN GAME AREA
+======================================= */
+main {
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+/* SCENE (GIF + STORY) */
+.scene img {
+  width: 100%;
+  border-radius: 10px;
+  animation: fadeIn 1s;
+}
+
+.scene p {
+  margin-top: 15px;
+  font-size: 1.1rem;
+}
+
+/* CHOICES BUTTONS */
+.choices {
+  margin-top: 20px;
+}
+
+.choices button {
+  margin: 10px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.choices button:hover {
+  background: #1d4ed8;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 30px;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* =======================================
+   ANIMATIONS
+======================================= */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* =======================================
+   RESPONSIVE
+======================================= */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+  .scene p {
+    font-size: 1rem;
+  }
+  .choices button {
+    padding: 10px 14px;
+    font-size: 0.9rem;
+  }
+}

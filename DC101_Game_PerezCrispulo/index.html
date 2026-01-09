@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Choice Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Link sa CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>🛡 Cyber Choice</h1>
+    <p>An Interactive Story Game</p>
+  </header>
+
+  <!-- MAIN GAME AREA -->
+  <main>
+    <!-- SCENE: GIF + STORY -->
+    <section class="scene">
+      <img id="sceneImage" src="assets/start.gif" alt="Story Scene">
+      <p id="storyText">
+        You received a suspicious message online. What will you do?
+      </p>
+    </section>
+
+    <!-- CHOICES: BUTTONS -->
+    <section class="choices" id="choices">
+      <button onclick="choose(1)">Open the message</button>
+      <button onclick="choose(2)">Ignore and report it</button>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Web Development 1 | Final Project</p>
+  </footer>
+
+  <!-- Link sa JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
